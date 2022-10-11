@@ -40,54 +40,69 @@ Start:
 Abandoned Building || 
 		Directions : north - Crossroads
 		Items : CrossBow
+
 	Main Crossroads || 
 		Directions : west - grocery store
 		Character : NPC1
+
 	grocery store || 
 		Directions: North - abandoned fairgrounds
 			      East - Crossroads
 		Monster: Zombie
+
 	abandoned fair grounds ||
 		Directions : North - Street Pharmaceuticals 
 			       South - Grocery Store
 			        West - Invasion Woods
 		Item : Spiked Bat
+
 	Street Pharmaceuticals
 		Directions : East - Radioactive Club
 			        South - Abandoned Fairgrounds
 		Item : Ducttape
+
 	radioactive club
 		Directions : West - Street Pharmaceuticals
 		Monster : zombie , zombie
+
 	invasion woods
 		Directions : North - Rusty Gun Store
 		Character : Blake The Bird Watcher
+
 	rusty gun store
 		Directions : North - Shanty Docks
 			        South - Invasion Woods
 		Item : Gun
+
 	Shanty docks 
 		Directions : East - Toxic River 			        South - Rusty Gun Store
 		Item : Raft
 		Character : Apocalyptic Sailor
+
 	toxic river
 		Directions : West - Zombie Motel Cave
 			        North - Not Deadly Depths
 			        East - Boss Room
+
 	zombie motel caves
 		Directions : South - Secret Bunker
 			        North - Invasion Woods
 		Monster: zombie
+
 	secret bunker
 		Directions : North - Zombie Motel Caves ( Or Could End Game Here )
 		Item : Portal
+
 	Not deadly depths
 		Directions : none(immediate end game)
+
 	Boss room
 		Directions : (if survive Boss fight) North - Safe Haven
 		Monster: Super Zombie Baby
+
 	safe haven
 		Directions : none ( Won Game )
+
 	infection drive ¿¿
 	filthy lake ¿¿
 	velociraptor ave ¿¿
