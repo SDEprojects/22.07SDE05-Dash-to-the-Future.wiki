@@ -122,16 +122,16 @@ Start:
 
 What are the items you can interact with? (Where are they located?)
 
-Bow and arrow - weapon
-Clorox - /\/\
-Spiked bat - weapon
-Pizza - /\/\
-Knife - /\/\
+Bow and arrow - weapon <br>
+Clorox - /\/\ <br>
+Spiked bat - weapon <br>
+Pizza - /\/\ <br>
+Knife - /\/\ <br>
 Ammo - w/ gun <br>
 Gun - weapon <br>
 Potion - /\/\ <br>
 Duct tape -heal // <br>
-Raft - to survive river //
+Raft - to survive river //<br>
 
 
 What characters are there?
