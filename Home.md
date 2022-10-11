@@ -122,7 +122,7 @@ Start:
 
 What are the items you can interact with? (Where are they located?)
 
-Crossbow - weapon <br>
+Crossbow w/ 1 bolt - weapon <br>
 Clorox - future <br>
 Spiked bat - weapon <br>
 Pizza - future <br>
