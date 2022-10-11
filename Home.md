@@ -127,9 +127,9 @@ Clorox - /\/\
 Spiked bat - weapon
 Pizza - /\/\
 Knife - /\/\
-Ammo - w/ gun
-Gun - weapon
-Potion - /\/\
+Ammo - w/ gun <br>
+Gun - weapon <br>
+Potion - /\/\ <br>
 Duct tape -heal // <br>
 Raft - to survive river //
 
