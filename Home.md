@@ -130,8 +130,8 @@ Knife - /\/\
 Ammo - w/ gun
 Gun - weapon
 Potion - /\/\
-Duct tape -heal
-Raft - to survive river
+Duct tape -heal //
+Raft - to survive river //
 
 
 What characters are there?
