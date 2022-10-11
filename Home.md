@@ -43,7 +43,7 @@ What are the locations?
 
 Start:   
 
-    Abandoned Building || 
+    Abandoned Building  
 		Directions : north - Crossroads,
 		Items : CrossBow
                 Description: Oops....looks like you got sent to the future. What are you going to do?
@@ -53,14 +53,14 @@ Start:
                              You can also see a warning sign in one corner that says, "Proceed with caution. There are zombies everywhere."
                              There are also crossroads north of you.                            
 
-	Main Crossroads || 
+	Main Crossroads  
 		Directions : west - grocery store,
 		Character : Road Warrior
                 Description: Looks like you are standing in the middle of the crossroad. It doesn't look too safe out here. You can see 
                              someone close to you, but don't know who that is. There is a grocery store to the west. There is nothing else 
                              in any other direction.
 
-	grocery store || 
+	grocery store  
 		Directions: North - abandoned fairgrounds
 			      East - Crossroads,
 		Monster: Zombie
@@ -69,7 +69,7 @@ Start:
                                          crossroads back to your east. 
                              Scenario 2: Zombie got the best of you. You died!
 
-	abandoned fair grounds ||
+	abandoned fair grounds 
 		Directions : North - Street Pharmaceuticals 
 			       South - Grocery Store
 			        West - Invasion Woods,
