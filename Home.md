@@ -73,7 +73,6 @@ Start:   Abandoned Building ||
 		Directions : West - Zombie Motel Cave
 			        North - Not Deadly Depths
 			        East - Boss Room
-		
 	zombie motel caves
 		Directions : South - Secret Bunker
 			        North - Invasion Woods
