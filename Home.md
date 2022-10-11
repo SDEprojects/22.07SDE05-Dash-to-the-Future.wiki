@@ -130,8 +130,8 @@ Knife - future <br>
 Ammo - w/ gun <br>
 Gun - weapon <br>
 Potion - future <br>
-Duct tape -heal // <br>
-Raft - to survive river //<br>
+Duct tape -heal <br>
+Raft - to survive river <br>
 
 
 What characters are there?
