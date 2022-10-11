@@ -38,7 +38,7 @@ What are the locations?
 
 Start:   
 
-        Abandoned Building || 
+     Abandoned Building || 
 		Directions : north - Crossroads,
 		Items : CrossBow
 
