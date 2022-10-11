@@ -17,10 +17,6 @@ What’s the story idea?
 -No way of returning to past, must survive this new world <br>
 -Secret scientific bunker with portal no one knows about because people always go back rather than sharing this info || player can choose to go back to past or continue game and reach safe-haven to share the news <br>
 
-What is the general flow?
-
-
-
 List of features?
 
 -Move-counter<br>
