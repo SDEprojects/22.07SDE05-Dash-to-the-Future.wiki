@@ -124,13 +124,13 @@ What are the items you can interact with? (Where are they located?)
 
 Crossbow w/ 1 bolt - weapon <br>
 Clorox - future <br>
-Spiked bat - weapon <br>
+Spiked bat - 1 time use - weapon <br>
 Pizza - future <br>
 Knife - future <br>
 Ammo - w/ gun <br>
 Gun - weapon <br>
 Potion - future <br>
-Duct tape -heal <br>
+Duct tape - heal <br>
 Raft - to survive river <br>
 
 
