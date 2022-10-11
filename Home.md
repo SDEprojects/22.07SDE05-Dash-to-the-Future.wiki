@@ -36,7 +36,8 @@ Dash to the future, A whole new world
 
 What are the locations?
 
-Start:   Abandoned Building || 
+Start:   
+Abandoned Building || 
 		Directions : north - Crossroads
 		Items : CrossBow
 	Main Crossroads || 
