@@ -2,7 +2,7 @@ Welcome to Dash to the Future wiki!
 
 What’s the story idea?
 
--Door-dash delivery guy ( input based )
+<span> -Door-dash delivery guy ( input based ) </span>
 -Delivers to an abandon building and finds it super sketchy with the door slightly cracked and enters home and SENT TO THE FUTURE
 -Once in the future he realizes the world is in shambles, there’s aliens everywhere with a hint of zombies. Very few human are left but he must survive at all costs 
 -First leaves abandoned building and sees a huge sign that says “ all hope is lost, unless you can find the safe haven”
