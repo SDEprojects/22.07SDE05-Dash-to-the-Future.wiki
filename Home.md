@@ -3,14 +3,14 @@ Welcome to Dash to the Future wiki!
 What’s the story idea?
 
 -Door-dash delivery guy ( input based ) <br>
--Delivers to an abandon building and finds it super sketchy with the door slightly cracked and enters home and SENT TO THE FUTURE
--Once in the future he realizes the world is in shambles, there’s aliens everywhere with a hint of zombies. Very few human are left but he must survive at all costs 
--First leaves abandoned building and sees a huge sign that says “ all hope is lost, unless you can find the safe haven”
--On this journey to the safe haven, ( Door-dasher ) must overcome many obstacles and battles picking up different items and weapons, meeting different people and reminiscing breaks  along the way 
--Depending on different items or weapons in inventory, door-dasher may easily die and end ga for survive to the next battle getting closer to the safe-haven
--Also depending on different characters met throughout the (door-dasher) can gain help and knowledge or be told good luck on your own
--No way of returning to past, must survive this new world, 
--Secret scientific bunker with portal no one knows about because people always go back rather than sharing this info || player can choose to go back to past or continue game and reach safe-haven to share the news
+-Delivers to an abandon building and finds it super sketchy with the door slightly cracked and enters home and SENT TO THE FUTURE <br>
+-Once in the future he realizes the world is in shambles, there’s aliens everywhere with a hint of zombies. Very few human are left but he must survive at all costs <br>
+-First leaves abandoned building and sees a huge sign that says “ all hope is lost, unless you can find the safe haven” <br>
+-On this journey to the safe haven, ( Door-dasher ) must overcome many obstacles and battles picking up different items and weapons, meeting different people and reminiscing breaks  along the way <br>
+-Depending on different items or weapons in inventory, door-dasher may easily die and end ga for survive to the next battle getting closer to the safe-haven <br>
+-Also depending on different characters met throughout the (door-dasher) can gain help and knowledge or be told good luck on your own<br>
+-No way of returning to past, must survive this new world <br>
+-Secret scientific bunker with portal no one knows about because people always go back rather than sharing this info || player can choose to go back to past or continue game and reach safe-haven to share the news <br>
 
 What is the general flow?
 
@@ -18,17 +18,17 @@ What is the general flow?
 
 List of features?
 
--Move-counter
--User input based name
--inventory 
--pick-up items/weapons/heals
--movement
+-Move-counter<br>
+-User input based name<br>
+-inventory <br>
+-pick-up items/weapons/heals <br>
+-movement <br>
 	~N,S,E,W
--NPC interaction
--health gained and lost
--alternate endings
--critical decision-making
--eliminate zombies
+-NPC interaction <br>
+-health gained and lost <br>
+-alternate endings <br> 
+-critical decision-making<br>
+-eliminate zombies <br>
 
 Name of the game?
 
