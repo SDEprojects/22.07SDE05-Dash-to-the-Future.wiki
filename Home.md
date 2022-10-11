@@ -130,7 +130,7 @@ Knife - /\/\
 Ammo - w/ gun
 Gun - weapon
 Potion - /\/\
-Duct tape -heal //
+Duct tape -heal // <br>
 Raft - to survive river //
 
 
