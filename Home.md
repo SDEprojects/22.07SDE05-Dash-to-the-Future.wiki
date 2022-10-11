@@ -123,23 +123,23 @@ Start:
 What are the items you can interact with? (Where are they located?)
 
 Bow and arrow - weapon <br>
-Clorox - /\/\ <br>
+Clorox - future <br>
 Spiked bat - weapon <br>
-Pizza - /\/\ <br>
-Knife - /\/\ <br>
+Pizza - future <br>
+Knife - future <br>
 Ammo - w/ gun <br>
 Gun - weapon <br>
-Potion - /\/\ <br>
+Potion - future <br>
 Duct tape -heal // <br>
 Raft - to survive river //<br>
 
 
 What characters are there?
 
-Zombies
-NPC 1 - Road Warrior
-Npc 2 - Blake the Bird watcher
-Npc 3 - Apocalyptic Sailor
+Zombies <br>
+NPC 1 - Road Warrior <br>
+Npc 2 - Blake the Bird watcher <br>
+Npc 3 - Apocalyptic Sailor <br>
 
 User - input based
 
