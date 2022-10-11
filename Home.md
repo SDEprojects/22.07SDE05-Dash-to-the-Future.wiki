@@ -1,5 +1,10 @@
 Welcome to Dash to the Future wiki!
 
+This project is created as a practical application during a learning process and not intended to be a full release game in the future.
+
+This is a text-based RPG game that features a playable character that wanders around in an apocalyptic future.
+The character can talk to NPC, pick up items, attack zombies, and wander around to try to find the boss.
+
 What’s the story idea?
 
 -Door-dash delivery guy ( input based ) <br>
@@ -151,10 +156,10 @@ Technologies for building game?
 Java
 
 
-This first image is a rough design to an early game design.
+This first image is our first rough draft iteration for Dash to the future in basic concept (These are created as an initial draft and does not necessarily reflect a final project)
 ![2](https://user-images.githubusercontent.com/109391434/195141543-fc955a92-19b6-4547-81a6-c1e9bd583ec5.jpg)
 
-This second image is a more advanced version of the game with more rooms, items, and combat.
+This second image is an advanced version of the game with more rooms, items, and NPC if time allows. (These are created as an initial draft and does not necessarily reflect a final project)
 ![1](https://user-images.githubusercontent.com/109391434/195141541-84092c6b-7ff7-43cd-abf6-f508e9c6c701.jpg)
 
 
