@@ -3,7 +3,7 @@ Welcome to Dash to the Future wiki!
 This project is created as a practical application during a learning process and not intended to be a full release game in the future.
 
 This is a text-based RPG game that features a playable character that wanders around in an apocalyptic future.
-The character can talk to NPC, pick up items, attack zombies, and wander around to try to find the boss.
+The character can talk to NPC, pick up items, attack zombies, you must try to find the way back to the past or at least a safe haven!
 
 What’s the story idea?
 
